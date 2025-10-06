@@ -59,6 +59,7 @@ dependencies {
     implementation(libs.androidx.work.manager.ktx)
     implementation(libs.androidx.data.store)
     implementation(libs.androidx.navigation.compose)
+    implementation(project(":settings"))
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
